@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
 <!-- Meta Tag untuk Preview WhatsApp -->
 <meta property="og:title" content="Link WhatsApp SPPG" />
 <meta property="og:description" content="Silakan isi nama dan pilih lokasi SPPG." />
@@ -10,7 +13,7 @@
 <meta property="og:url" content="https://ilhamahmadr.github.io/LinkWa/" />
 <meta property="og:type" content="website" />
 
-<!-- Tambahan untuk Twitter/X (juga membantu beberapa platform) -->
+<!-- Twitter/X -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Link WhatsApp SPPG" />
 <meta name="twitter:description" content="Silakan isi nama dan pilih lokasi SPPG." />
@@ -18,8 +21,8 @@
 
 <title>Link WhatsApp SPPG</title>
 
-<!-- Font -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Google -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
 <style>
 *{
@@ -28,21 +31,27 @@
     box-sizing:border-box;
 }
 
-body{
+html, body{
+    width:100%;
+    height:100%;
     font-family:'Poppins', sans-serif;
+}
+
+body{
     min-height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
+    padding:15px;
     background:
         linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
         url('https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=1600&q=80');
     background-size:cover;
     background-position:center;
-    padding:20px;
+    background-repeat:no-repeat;
 }
 
-/* Glass Card */
+/* CARD */
 .login-box{
     width:100%;
     max-width:420px;
@@ -51,7 +60,7 @@ body{
     -webkit-backdrop-filter:blur(18px);
     border:1px solid rgba(255,255,255,0.18);
     border-radius:20px;
-    padding:45px 35px;
+    padding:40px 28px;
     box-shadow:0 25px 60px rgba(0,0,0,0.35);
     animation:fadeUp 1s ease;
 }
@@ -67,39 +76,40 @@ body{
     }
 }
 
+/* JUDUL */
 .login-box h1{
     text-align:center;
     color:#ffffff;
-    font-size:42px;
+    font-size:32px;
     font-weight:700;
-    margin-bottom:35px;
+    margin-bottom:28px;
+    line-height:1.2;
     text-shadow:0 2px 10px rgba(0,0,0,0.3);
 }
 
+/* INPUT */
 .input-group{
-    margin-bottom:20px;
+    margin-bottom:18px;
 }
 
 .input-group input,
 .input-group select{
     width:100%;
-    padding:16px 18px;
+    padding:15px 16px;
     border:none;
     outline:none;
-    border-radius:8px;
+    border-radius:10px;
     background:rgba(0,0,0,0.25);
     color:#ffffff;
-    font-size:15px;
+    font-size:16px;
     font-family:'Poppins', sans-serif;
     transition:0.3s;
+    appearance:none;
+    -webkit-appearance:none;
 }
 
 .input-group input::placeholder{
     color:rgba(255,255,255,0.75);
-}
-
-.input-group select{
-    color:#ffffff;
 }
 
 .input-group select option{
@@ -112,18 +122,19 @@ body{
     box-shadow:0 0 0 2px rgba(138,43,226,0.4);
 }
 
+/* BUTTON */
 .submit-btn{
     width:100%;
     border:none;
     padding:15px;
-    border-radius:8px;
-    font-size:22px;
+    border-radius:10px;
+    font-size:20px;
     font-weight:600;
     color:#fff;
     cursor:pointer;
     background:linear-gradient(90deg,#7b2ff7,#9b4dff);
     transition:0.3s;
-    margin-top:10px;
+    margin-top:8px;
     box-shadow:0 10px 25px rgba(123,47,247,0.35);
 }
 
@@ -132,11 +143,13 @@ body{
     box-shadow:0 15px 35px rgba(123,47,247,0.45);
 }
 
+/* FOOTER */
 .footer-text{
     text-align:center;
     color:rgba(255,255,255,0.85);
-    margin-top:22px;
-    font-size:14px;
+    margin-top:18px;
+    font-size:13px;
+    line-height:1.5;
 }
 
 .footer-text span{
@@ -144,18 +157,86 @@ body{
     font-weight:600;
 }
 
-/* Responsive */
-@media (max-width:480px){
+/* TABLET */
+@media (max-width:768px){
     .login-box{
-        padding:35px 25px;
+        max-width:100%;
+        padding:32px 22px;
+        border-radius:18px;
     }
 
     .login-box h1{
-        font-size:34px;
+        font-size:28px;
+        margin-bottom:24px;
+    }
+
+    .input-group input,
+    .input-group select{
+        padding:14px;
+        font-size:15px;
     }
 
     .submit-btn{
-        font-size:20px;
+        font-size:18px;
+        padding:14px;
+    }
+
+    .footer-text{
+        font-size:12px;
+    }
+}
+
+/* HP */
+@media (max-width:480px){
+    body{
+        padding:10px;
+    }
+
+    .login-box{
+        padding:28px 18px;
+        border-radius:16px;
+    }
+
+    .login-box h1{
+        font-size:24px;
+        margin-bottom:20px;
+    }
+
+    .input-group{
+        margin-bottom:15px;
+    }
+
+    .input-group input,
+    .input-group select{
+        padding:13px 14px;
+        font-size:14px;
+        border-radius:8px;
+    }
+
+    .submit-btn{
+        font-size:17px;
+        padding:13px;
+        border-radius:8px;
+    }
+
+    .footer-text{
+        font-size:11px;
+        margin-top:14px;
+    }
+}
+
+/* HP Sangat Kecil */
+@media (max-width:360px){
+    .login-box{
+        padding:24px 15px;
+    }
+
+    .login-box h1{
+        font-size:22px;
+    }
+
+    .submit-btn{
+        font-size:16px;
     }
 }
 </style>
@@ -166,14 +247,13 @@ body{
     <h1>Link WhatsApp</h1>
 
     <form id="formSPPG">
-
         <div class="input-group">
             <input
                 type="text"
                 id="nama"
                 placeholder="Nama Lengkap"
                 required
-            >
+            />
         </div>
 
         <div class="input-group">
@@ -193,7 +273,7 @@ body{
         </button>
 
         <div class="footer-text">
-        <span>Kalo sudah sis semua klik kirim</span>
+            <span>Kalau sudah diisi semua, klik Kirim</span>
         </div>
     </form>
 </div>
@@ -205,7 +285,7 @@ document.getElementById('formSPPG').addEventListener('submit', function(e){
     const nama = document.getElementById('nama').value.trim();
     const sppg = document.getElementById('sppg').value;
 
-    if(!nama || !sppg){
+    if (!nama || !sppg) {
         alert('Silakan isi nama dan pilih lokasi SPPG.');
         return;
     }
@@ -213,8 +293,8 @@ document.getElementById('formSPPG').addEventListener('submit', function(e){
     const nomorWA = '6285181309503';
 
     const pesan =
-`Nama: ${nama}.
-Dari: ${sppg}.`;
+`Nama: ${nama}
+Dari: ${sppg}`;
 
     const url = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
 
